@@ -6,15 +6,6 @@
   </p>
 </div>
 
-> [!IMPORTANT]
-> **项目近况**
->
-> web-tracing 是 Tracera 的开源技术起点。后续本项目将以低频、必要维护为主，不再进行高频的新功能迭代，也不承诺固定的版本与 Issue 响应周期。
->
-> Tracera 不是 web-tracing 的简单改名，而是沿着这套前端监控技术积累重新构建的独立项目，继续完善服务端可靠处理、数据分析、错误现场回放、Source Map 定位、PageSpy 用户直连、私有部署，以及基于真实系统证据的 Agent Runtime。
->
-> Tracera 当前处于 Beta 内测阶段，功能、界面与开放方式仍会持续调整（当前已经确定 sdk、前端层面都会进行开源，目前还在内测，完毕后会进行开源等 sdk 发布动作）。项目介绍、在线体验入口、体验账号和相关说明请查看 [Tracera Site](https://tracera.cn)。
-
 ## 官方文档
 [官方文档 https://m-cheng-web.github.io/web-tracing/](https://m-cheng-web.github.io/web-tracing/)
 
